@@ -1,0 +1,1 @@
+{"agentDesc":"肉じゃがの材料と手順を1つずつ表示し、音声コマンド「次」「戻って」「もう一度」で操作できる料理ナビ","agentName":"料理ナビ試作","pages":["pages/index/index"],"permissions":["RECORD_AUDIO"],"window":{"navigationBarTitleText":"料理ナビ試作"}}
